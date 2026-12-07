@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(ProcessLab LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(processlab src/main.cpp)
+add_executable(scheduler_tests tests/test.cpp)
+enable_testing()
+add_test(NAME scheduling COMMAND scheduler_tests)
